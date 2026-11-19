@@ -76,6 +76,11 @@ function mostrarGastosAgrupadosWeb(idElemento, agrup, periodo){
     elementoGastoWeb.append(divAgrupacion)
 }
 
+function repintar(){
+    mostrarDatoEnId("presupuesto", gP.mostrarPresupuesto());
+
+}
+
 export{
     mostrarDatoEnId,
     mostrarGastoWeb,
