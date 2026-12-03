@@ -78,11 +78,13 @@ function mostrarGastosAgrupadosWeb(idElemento, agrup, periodo){
 
 function repintar(){
     mostrarDatoEnId("presupuesto", gP.mostrarPresupuesto());
-
+    mostrarDatoEnId("gastos-totales", gP.calcularTotalGastos());
+    mostrarDatoEnId("balance-total", gP.calcularBalance());
 }
 
 export{
     mostrarDatoEnId,
     mostrarGastoWeb,
-    mostrarGastosAgrupadosWeb
+    mostrarGastosAgrupadosWeb,
+    repintar
 }
